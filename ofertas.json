@@ -1,6 +1,118 @@
 {
- "atualizado_em": "2027-01-01T01:54:28+00:00",
+ "atualizado_em": "2027-01-01T06:24:37+00:00",
  "ofertas": [
+  {
+   "id": "shopee:40579870809",
+   "loja": "Shopee · Pet_Store",
+   "fonte": "shopee",
+   "titulo": "Arranhador Para Gato Parede 53x20 Grande Brinquedo Pet",
+   "preco": 20.49,
+   "preco_original": 49.98,
+   "desconto": 59,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/1gLP1OZtNt",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvlyo1bykef47c",
+   "categoria": "pet",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
+  {
+   "id": "shopee:58216205841",
+   "loja": "Shopee · PULSE LTDA",
+   "fonte": "shopee",
+   "titulo": "Maleta Maquiagem Luxuosa Dourado Prata Multicores Kit Completo Sombras Blush Batom Presente Feminino",
+   "preco": 197.76,
+   "preco_original": 637.94,
+   "desconto": 69,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/8fV9MCArMU",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-mrv39tofzapy46",
+   "categoria": "presentes",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
+  {
+   "id": "shopee:22399173523",
+   "loja": "Shopee · lampadasstore",
+   "fonte": "shopee",
+   "titulo": "Papai Noel Subindo Na Corda Decoração Elétrica Automática Bonecas De Pelúcia Brinquedos",
+   "preco": 69.79,
+   "preco_original": 232.63,
+   "desconto": 69,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/8fV9MBbanR",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mrgqfqm8stfpdf",
+   "categoria": "brinquedos",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
+  {
+   "id": "shopee:11720146857",
+   "loja": "Shopee · DAFUSHOP_brasil",
+   "fonte": "shopee",
+   "titulo": "Maquina de Barbear cortar cabelo Aparador Profissional barbeador acabamento Sem Fio Portátil",
+   "preco": 16.99,
+   "preco_original": 60.68,
+   "desconto": 72,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/4qIQn5Drvh",
+   "imagem": "https://cf.shopee.com.br/file/7b95b6cd68b2c230f14881e33584057b",
+   "categoria": "beleza_perfumaria",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
+  {
+   "id": "shopee:40908944920",
+   "loja": "Shopee · Choice Oficial",
+   "fonte": "shopee",
+   "titulo": "Óculos De Sol Esportivos Featherlight Semi-rim Com Lente Uv400, Ideais Para Corrida, Ciclismo E viagens",
+   "preco": 21.06,
+   "preco_original": 81.0,
+   "desconto": 74,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/2Lb5ocFksc",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134301-7rdx1-mc0roiwcxh34da",
+   "categoria": "oculos",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
+  {
+   "id": "shopee:58214714563",
+   "loja": "Shopee · B2 Online",
+   "fonte": "shopee",
+   "titulo": "Tênis Mizuno Cool Ride 3 Masculino",
+   "preco": 293.89,
+   "preco_original": 1224.54,
+   "desconto": 75,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/9ph6kDnFLg",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mqxt8uw1wav8a2",
+   "categoria": "marcas_esportivas",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
+  {
+   "id": "shopee:58259312483",
+   "loja": "Shopee · FROOG-8",
+   "fonte": "shopee",
+   "titulo": "Calça Legging Esportiva Cintura Alta Com Bolso Empina Bumbum Zero Transparência Respirável Fitness Academia Yoga",
+   "preco": 49.98,
+   "preco_original": 199.92,
+   "desconto": 75,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/4B2jzndx9A",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mw88uohinls03e",
+   "categoria": "fitness",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
+  {
+   "id": "shopee:41728036780",
+   "loja": "Shopee · Choice Oficial",
+   "fonte": "shopee",
+   "titulo": "2/4 Pçs Moda Quadrada Relógios Femininos Casual Pulseira De Silicone Relógio De Pulso De Quartzo Com Coração Conjunto Me",
+   "preco": 21.63,
+   "preco_original": 90.12,
+   "desconto": 75,
+   "frete_gratis": false,
+   "link": "https://s.shopee.com.br/8KsIxV9gAp",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-mrbb9hx9nri850",
+   "categoria": "acessorios",
+   "publicado_em": "2027-01-01T06:24:37+00:00"
+  },
   {
    "id": "shopee:22098082869",
    "loja": "Shopee · Panda Max Brasil",
@@ -562,20 +674,6 @@
    "publicado_em": "2026-12-30T19:00:16+00:00"
   },
   {
-   "id": "shopee:40579870809",
-   "loja": "Shopee · Pet_Store",
-   "fonte": "shopee",
-   "titulo": "Arranhador Para Gato Parede 53x20 Grande Brinquedo Pet",
-   "preco": 20.49,
-   "preco_original": 49.98,
-   "desconto": 59,
-   "frete_gratis": false,
-   "link": "https://s.shopee.com.br/2VuPHKkFwX",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvlyo1bykef47c",
-   "categoria": "pet",
-   "publicado_em": "2026-12-30T05:59:31+00:00"
-  },
-  {
    "id": "shopee:41008962775",
    "loja": "Shopee · fashionstyle.br",
    "fonte": "shopee",
@@ -587,20 +685,6 @@
    "link": "https://s.shopee.com.br/5frQPlM2fd",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qve5-ljmfyg33vvgq69",
    "categoria": "brinquedos",
-   "publicado_em": "2026-12-30T05:59:31+00:00"
-  },
-  {
-   "id": "shopee:58216205841",
-   "loja": "Shopee · PULSE LTDA",
-   "fonte": "shopee",
-   "titulo": "Maleta Maquiagem Luxuosa Dourado Prata Multicores Kit Completo Sombras Blush Batom Presente Feminino",
-   "preco": 197.76,
-   "preco_original": 637.94,
-   "desconto": 69,
-   "frete_gratis": false,
-   "link": "https://s.shopee.com.br/9KkimVpwWM",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-mrv39tofzapy46",
-   "categoria": "presentes",
    "publicado_em": "2026-12-30T05:59:31+00:00"
   },
   {
@@ -618,20 +702,6 @@
    "publicado_em": "2026-12-30T05:59:31+00:00"
   },
   {
-   "id": "shopee:11720146857",
-   "loja": "Shopee · DAFUSHOP_brasil",
-   "fonte": "shopee",
-   "titulo": "Maquina de Barbear cortar cabelo Aparador Profissional barbeador acabamento Sem Fio Portátil",
-   "preco": 16.99,
-   "preco_original": 60.68,
-   "desconto": 72,
-   "frete_gratis": false,
-   "link": "https://s.shopee.com.br/8poTnRYRsr",
-   "imagem": "https://cf.shopee.com.br/file/7b95b6cd68b2c230f14881e33584057b",
-   "categoria": "beleza_perfumaria",
-   "publicado_em": "2026-12-30T05:59:31+00:00"
-  },
-  {
    "id": "shopee:22498781114",
    "loja": "Shopee · yiyiyi",
    "fonte": "shopee",
@@ -643,34 +713,6 @@
    "link": "https://s.shopee.com.br/5qAqc6yCH9",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcw6gui5vk1e01",
    "categoria": "gamer",
-   "publicado_em": "2026-12-30T05:59:31+00:00"
-  },
-  {
-   "id": "shopee:40908944920",
-   "loja": "Shopee · Choice Oficial",
-   "fonte": "shopee",
-   "titulo": "Óculos De Sol Esportivos Featherlight Semi-rim Com Lente Uv400, Ideais Para Corrida, Ciclismo E viagens",
-   "preco": 21.06,
-   "preco_original": 81.0,
-   "desconto": 74,
-   "frete_gratis": false,
-   "link": "https://s.shopee.com.br/40jCQmD6Ez",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134301-7rdx1-mc0roiwcxh34da",
-   "categoria": "oculos",
-   "publicado_em": "2026-12-30T05:59:31+00:00"
-  },
-  {
-   "id": "shopee:41728036780",
-   "loja": "Shopee · Choice Oficial",
-   "fonte": "shopee",
-   "titulo": "2/4 Pçs Moda Quadrada Relógios Femininos Casual Pulseira De Silicone Relógio De Pulso De Quartzo Com Coração Conjunto Me",
-   "preco": 21.63,
-   "preco_original": 90.12,
-   "desconto": 75,
-   "frete_gratis": false,
-   "link": "https://s.shopee.com.br/4LM6HOt6oX",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-mrbb9hx9nri850",
-   "categoria": "acessorios",
    "publicado_em": "2026-12-30T05:59:31+00:00"
   },
   {
@@ -797,34 +839,6 @@
    "link": "https://s.shopee.com.br/3BA5R3PaVP",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82604-mjeewbhlfsp367",
    "categoria": "bebe_infantil",
-   "publicado_em": "2026-12-29T19:30:23+00:00"
-  },
-  {
-   "id": "shopee:20197726295",
-   "loja": "Shopee · TIKO SHOP",
-   "fonte": "shopee",
-   "titulo": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso",
-   "preco": 15.93,
-   "preco_original": 59.0,
-   "desconto": 73,
-   "frete_gratis": false,
-   "link": "https://s.shopee.com.br/5LEaeSFd0o",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
-   "categoria": "moveis",
-   "publicado_em": "2026-12-29T19:30:23+00:00"
-  },
-  {
-   "id": "shopee:22194360521",
-   "loja": "Shopee · Pichau",
-   "fonte": "shopee",
-   "titulo": "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho, Preto, TGT-SHRC-RD01",
-   "preco": 94.9,
-   "preco_original": 379.6,
-   "desconto": 75,
-   "frete_gratis": false,
-   "link": "https://s.shopee.com.br/7pvuzmqaDb",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqeqor4mxm2o65",
-   "categoria": "gamer",
    "publicado_em": "2026-12-29T19:30:23+00:00"
   }
  ]
